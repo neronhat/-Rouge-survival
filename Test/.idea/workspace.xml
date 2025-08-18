@@ -1,0 +1,964 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5b6a0c65-b549-42e7-9b70-5f282b140140" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Assets/Plugins/Android/mainTemplate.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assets/Plugins/Android/mainTemplate.gradle.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assets/materials/map/map.mat" beforeDir="false" afterPath="$PROJECT_DIR$/../Assets/materials/map/map.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../ProjectSettings/ProjectSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Test.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/libraries/Gradle____unityLibrary_libs_unity_classes_jar.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/modules/New_folder.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/modules/launcher/New_folder.launcher.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/modules/unityLibrary/New_folder.unityLibrary.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/generated/not_namespaced_r_class_sources/debug/processDebugResources/r/com/DefaultCompany/SurvivalHeroChaos/R.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/generated/not_namespaced_r_class_sources/debug/processDebugResources/r/com/unity3d/player/R.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/generated/source/buildConfig/debug/com/DefaultCompany/SurvivalHeroChaos/BuildConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/annotation_processor_list/debug/annotationProcessors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/apk_list/debug/mainApkListPersistenceDebug/apk-list.gson" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/blame/res/debug/multi-v2/debug.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/blame/res/debug/multi-v2/values-v21.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/blame/res/debug/multi-v2/values-v28.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/blame/res/debug/multi-v2/values.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/blame/res/debug/single/debug.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/bundle_dependency_report/debug/dependencies.pb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/bundle_manifest/debug/processDebugManifest/bundle-manifest/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/bundle_manifest/debug/processDebugManifest/bundle-manifest/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/compatible_screen_manifest/debug/createDebugCompatibleScreenManifests/out/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/debug-mergeJavaRes/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/debug-mergeJavaRes/zip-cache/VKH454aDhViMLtvBJ1BB6oiRyh4=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/debug-mergeJavaRes/zip-cache/aXipEJzYH_ogyQOPd00GAcBO4rY=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/debug-mergeJniLibs/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/debug-mergeJniLibs/zip-cache/VKH454aDhViMLtvBJ1BB6oiRyh4=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/debug-mergeJniLibs/zip-cache/aXipEJzYH_ogyQOPd00GAcBO4rY=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/mergeDebugAssets/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/mergeDebugResources/compile-file-map.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/mergeDebugResources/merged.dir/values-v21/values-v21.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/mergeDebugResources/merged.dir/values-v28/values-v28.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/mergeDebugResources/merged.dir/values/values.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/mergeDebugResources/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/mergeDebugShaders/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/release-mergeJavaRes/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/incremental/release-mergeJniLibs/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/instant_app_manifest/debug/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/instant_app_manifest/debug/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/instant_run_merged_manifests/debug/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/BuildConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$id.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$mipmap.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$string.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$style.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/unity3d/player/R$style.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/unity3d/player/R.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/linked_res_for_bundle/debug/bundleDebugResources/bundled-res.ap_" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/Metadata/global-metadata.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/Resources/mscorlib.dll-resources.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/2.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/2.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/2.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/2.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/4.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/4.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/4.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/4.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/4.5/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/4.5/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/4.5/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/4.5/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/browscap.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/Managed/etc/mono/mconfig/config.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/boot.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/data.unity3d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/sharedassets1.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/sharedassets2.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_assets/debug/out/bin/Data/unity default resources" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_manifests/debug/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/merged_manifests/debug/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/metadata_feature_manifest/debug/processDebugManifest/metadata-feature/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/metadata_library_dependencies_report/debug/dependencies.pb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/module_bundle/debug/buildDebugPreBundle/out/base.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/module_bundle/release/buildReleasePreBundle/out/base.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/processed_res/debug/processDebugResources/out/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/processed_res/debug/processDebugResources/out/resources-debug.ap_" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-hdpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-hdpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-hdpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-ldpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-ldpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-ldpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-mdpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-mdpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-mdpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-xhdpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-xhdpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-xhdpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-xxhdpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-xxhdpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-xxhdpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-xxxhdpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-xxxhdpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/mipmap-xxxhdpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/values-v21_values-v21.arsc.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/values-v28_values-v28.arsc.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/merged/debug/values_values.arsc.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/res/symbol-table-with-package/debug/package-aware-r.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/signing_config/release/out/signing-config.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/symbols/debug/R.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/5.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/8/com/DefaultCompany/SurvivalHeroChaos/BuildConfig.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/8/com/DefaultCompany/SurvivalHeroChaos/R$id.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/8/com/DefaultCompany/SurvivalHeroChaos/R$mipmap.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/8/com/DefaultCompany/SurvivalHeroChaos/R$string.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/8/com/DefaultCompany/SurvivalHeroChaos/R$style.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/8/com/DefaultCompany/SurvivalHeroChaos/R.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/8/com/unity3d/player/R$style.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/8/com/unity3d/player/R.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexBuilder/debug/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexMerger/debug/0/classes.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/dexMerger/debug/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/externalLibsDexMerger/debug/0/classes.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/externalLibsDexMerger/debug/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/mergeJavaRes/debug/0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/mergeJavaRes/debug/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/mergeJniLibs/debug/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/mergeJniLibs/debug/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/mergeJniLibs/debug/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/mergeJniLibs/debug/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/mergeJniLibs/debug/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/mergeJniLibs/debug/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/mergeJniLibs/debug/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/intermediates/transforms/stripDebugSymbol/debug/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/outputs/logs/manifest-merger-debug-report.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/tmp/compileDebugJavaWithJavac/source-classes-mapping.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/build/tmp/compileReleaseJavaWithJavac/source-classes-mapping.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-hdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-hdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-hdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-ldpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-ldpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-ldpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-mdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-mdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-mdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-xhdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-xhdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-xhdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-xxhdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-xxhdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-xxhdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-xxxhdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-xxxhdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/mipmap-xxxhdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/values-v21/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/values-v28/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/values/ids.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/launcher/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/local.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/generated/source/buildConfig/debug/com/unity3d/player/BuildConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/aapt_friendly_merged_manifests/debug/aapt/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/aapt_friendly_merged_manifests/debug/aapt/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/annotation_processor_list/debug/annotationProcessors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/compile_library_classes/debug/classes.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/compile_only_not_namespaced_r_class_jar/debug/generateDebugRFile/R.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/incremental/debug-mergeJniLibs/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/incremental/mergeDebugShaders/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/incremental/packageDebugAssets/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/incremental/packageDebugResources/compile-file-map.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/incremental/packageDebugResources/merged.dir/values-v21/values-v21.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/incremental/packageDebugResources/merged.dir/values-v28/values-v28.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/incremental/packageDebugResources/merged.dir/values/values.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/incremental/packageDebugResources/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/incremental/release-mergeJniLibs/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/intermediate-jars/debug/jni/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/intermediate-jars/debug/jni/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/intermediate-jars/debug/jni/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/intermediate-jars/debug/jni/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/intermediate-jars/debug/jni/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/intermediate-jars/debug/jni/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/unity3d/player/BuildConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/unity3d/player/UnityPlayerActivity.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/Metadata/global-metadata.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/Resources/mscorlib.dll-resources.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/2.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/2.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/2.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/2.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/4.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/4.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/4.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/4.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/4.5/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/4.5/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/4.5/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/4.5/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/browscap.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/Managed/etc/mono/mconfig/config.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/boot.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/data.unity3d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/sharedassets1.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/sharedassets2.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_assets/debug/out/bin/Data/unity default resources" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_java_res/debug/res.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/library_manifest/debug/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/merged_jni_libs/debug/out/arm64-v8a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/merged_jni_libs/debug/out/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/merged_jni_libs/debug/out/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/merged_jni_libs/debug/out/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/merged_jni_libs/debug/out/armeabi-v7a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/merged_jni_libs/debug/out/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/merged_jni_libs/debug/out/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/merged_jni_libs/debug/out/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/merged_manifests/debug/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/packaged_res/debug/values-v21/values-v21.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/packaged_res/debug/values-v28/values-v28.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/packaged_res/debug/values/values.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/res/symbol-table-with-package/debug/package-aware-r.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/runtime_library_classes/debug/classes.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/symbols/debug/R.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/mergeJniLibs/debug/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/mergeJniLibs/debug/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/mergeJniLibs/debug/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/mergeJniLibs/debug/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/mergeJniLibs/debug/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/mergeJniLibs/debug/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/mergeJniLibs/debug/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/stripDebugSymbol/debug/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/intermediates/transforms/stripDebugSymbol/debug/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/outputs/logs/manifest-merger-debug-report.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/tmp/compileDebugJavaWithJavac/source-classes-mapping.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/build/tmp/compileReleaseJavaWithJavac/source-classes-mapping.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/libs/unity-classes.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/proguard-unity.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/Metadata/global-metadata.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/Resources/mscorlib.dll-resources.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/browscap.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/mconfig/config.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/boot.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/data.unity3d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/sharedassets1.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/sharedassets2.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/assets/bin/Data/unity default resources" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/java/com/unity3d/player/UnityPlayerActivity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/jniLibs/arm64-v8a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/jniLibs/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/jniLibs/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/jniLibs/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/jniLibs/armeabi-v7a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/jniLibs/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/jniLibs/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/jniLibs/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/res/values-v21/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/res/values-v28/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/New folder/unityLibrary/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/libraries/Gradle____unityLibrary_libs_unity_classes_jar.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/modules/ProAnd1.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/modules/launcher/ProAnd1.launcher.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/modules/unityLibrary/ProAnd1.unityLibrary.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/generated/not_namespaced_r_class_sources/release/processReleaseResources/r/com/DefaultCompany/SurvivalHeroChaos/R.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/generated/not_namespaced_r_class_sources/release/processReleaseResources/r/com/unity3d/player/R.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/generated/source/buildConfig/release/com/DefaultCompany/SurvivalHeroChaos/BuildConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/annotation_processor_list/release/annotationProcessors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/bundle_dependency_report/release/dependencies.pb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/bundle_manifest/release/processReleaseManifest/bundle-manifest/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/bundle_manifest/release/processReleaseManifest/bundle-manifest/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/incremental/mergeReleaseJniLibFolders/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/incremental/release-mergeJavaRes/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/incremental/release-mergeJavaRes/zip-cache/+9eP_K60epignXAfn0t76x3UHg4=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/incremental/release-mergeJavaRes/zip-cache/h8tXGOwl8WL5z4IXPfXHcKWvcHU=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/incremental/release-mergeJniLibs/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/incremental/release-mergeJniLibs/zip-cache/+9eP_K60epignXAfn0t76x3UHg4=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/incremental/release-mergeJniLibs/zip-cache/h8tXGOwl8WL5z4IXPfXHcKWvcHU=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/instant_app_manifest/release/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/instant_app_manifest/release/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/instant_run_merged_manifests/release/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/BuildConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$id.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$mipmap.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$string.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$style.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/unity3d/player/R$style.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/unity3d/player/R.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/merged_manifests/release/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/merged_manifests/release/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/metadata_feature_manifest/release/processReleaseManifest/metadata-feature/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/metadata_library_dependencies_report/release/dependencies.pb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/module_bundle/release/buildReleasePreBundle/out/base.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/processed_res/release/processReleaseResources/out/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/processed_res/release/processReleaseResources/out/resources-release.ap_" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/res/symbol-table-with-package/release/package-aware-r.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/signing_config/release/out/signing-config.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/symbols/release/R.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/5.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/BuildConfig.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/R$id.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/R$mipmap.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/R$string.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/R$style.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/R.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/8/com/unity3d/player/R$style.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/8/com/unity3d/player/R.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexBuilder/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexMerger/release/0/classes.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/dexMerger/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/externalLibsDexMerger/release/0/classes.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/externalLibsDexMerger/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/mergeJavaRes/release/0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/mergeJavaRes/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/mergeJniLibs/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/intermediates/transforms/stripDebugSymbol/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/outputs/logs/manifest-merger-release-report.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/build/tmp/compileReleaseJavaWithJavac/source-classes-mapping.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-hdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-hdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-hdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-ldpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-ldpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-ldpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-mdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-mdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-mdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-xhdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-xhdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-xhdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-xxhdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-xxhdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-xxhdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-xxxhdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-xxxhdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/mipmap-xxxhdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/values-v21/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/values-v28/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/values/ids.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/launcher/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/local.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/aapt_friendly_merged_manifests/release/aapt/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/aapt_friendly_merged_manifests/release/aapt/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/annotation_processor_list/release/annotationProcessors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/compile_library_classes/release/classes.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/incremental/mergeReleaseJniLibFolders/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/incremental/release-mergeJniLibs/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/intermediate-jars/release/jni/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/intermediate-jars/release/jni/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/intermediate-jars/release/jni/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/intermediate-jars/release/jni/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/intermediate-jars/release/jni/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/intermediate-jars/release/jni/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/unity3d/player/BuildConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/unity3d/player/UnityPlayerActivity.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/library_java_res/release/res.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/library_manifest/release/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/merged_jni_libs/release/out/arm64-v8a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/merged_jni_libs/release/out/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/merged_jni_libs/release/out/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/merged_jni_libs/release/out/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/merged_jni_libs/release/out/armeabi-v7a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/merged_jni_libs/release/out/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/merged_jni_libs/release/out/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/merged_jni_libs/release/out/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/merged_manifests/release/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/runtime_library_classes/release/classes.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/outputs/logs/manifest-merger-release-report.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/build/tmp/compileReleaseJavaWithJavac/source-classes-mapping.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/libs/unity-classes.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/proguard-unity.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/Metadata/global-metadata.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/Resources/mscorlib.dll-resources.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/browscap.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/mconfig/config.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/boot.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/data.unity3d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/sharedassets1.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/sharedassets2.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/assets/bin/Data/unity default resources" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/java/com/unity3d/player/UnityPlayerActivity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/jniLibs/arm64-v8a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/jniLibs/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/jniLibs/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/jniLibs/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/jniLibs/armeabi-v7a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/jniLibs/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/jniLibs/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/jniLibs/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/res/values-v21/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/res/values-v28/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd1/unityLibrary/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/libraries/Gradle____unityLibrary_libs_unity_classes_jar.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/modules/ProAnd2.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/modules/launcher/ProAnd2.launcher.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/modules/unityLibrary/ProAnd2.unityLibrary.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/generated/not_namespaced_r_class_sources/release/processReleaseResources/r/com/DefaultCompany/SurvivalHeroChaos/R.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/generated/not_namespaced_r_class_sources/release/processReleaseResources/r/com/unity3d/player/R.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/generated/source/buildConfig/release/com/DefaultCompany/SurvivalHeroChaos/BuildConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/annotation_processor_list/release/annotationProcessors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/apk_list/release/mainApkListPersistenceRelease/apk-list.gson" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/blame/res/release/multi-v2/release.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/blame/res/release/multi-v2/values-v21.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/blame/res/release/multi-v2/values-v28.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/blame/res/release/multi-v2/values.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/blame/res/release/single/release.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/bundle_dependency_report/release/dependencies.pb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/bundle_manifest/release/processReleaseManifest/bundle-manifest/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/bundle_manifest/release/processReleaseManifest/bundle-manifest/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/compatible_screen_manifest/release/createReleaseCompatibleScreenManifests/out/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/mergeReleaseAssets/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/mergeReleaseJniLibFolders/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/mergeReleaseResources/compile-file-map.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/mergeReleaseResources/merged.dir/values-v21/values-v21.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/mergeReleaseResources/merged.dir/values-v28/values-v28.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/mergeReleaseResources/merged.dir/values/values.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/mergeReleaseResources/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/mergeReleaseShaders/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/release-mergeJavaRes/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/release-mergeJavaRes/zip-cache/HkE8m8xP2IHLlD594HOqAcGKYEU=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/release-mergeJavaRes/zip-cache/g5_HDoTPFRkziUGRywm9QxzAT3k=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/release-mergeJniLibs/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/release-mergeJniLibs/zip-cache/HkE8m8xP2IHLlD594HOqAcGKYEU=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/incremental/release-mergeJniLibs/zip-cache/g5_HDoTPFRkziUGRywm9QxzAT3k=" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/instant_app_manifest/release/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/instant_app_manifest/release/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/instant_run_merged_manifests/release/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/BuildConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$id.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$mipmap.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$string.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R$style.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/DefaultCompany/SurvivalHeroChaos/R.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/unity3d/player/R$style.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/unity3d/player/R.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/linked_res_for_bundle/release/bundleReleaseResources/bundled-res.ap_" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/Metadata/global-metadata.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/Resources/mscorlib.dll-resources.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/2.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/2.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/2.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/2.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/4.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/4.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/4.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/4.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/4.5/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/4.5/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/4.5/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/4.5/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/browscap.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/Managed/etc/mono/mconfig/config.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/boot.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/data.unity3d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/sharedassets1.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/sharedassets2.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_assets/release/out/bin/Data/unity default resources" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_manifests/release/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/merged_manifests/release/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/metadata_feature_manifest/release/processReleaseManifest/metadata-feature/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/metadata_library_dependencies_report/release/dependencies.pb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/module_bundle/release/buildReleasePreBundle/out/base.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/processed_res/release/processReleaseResources/out/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/processed_res/release/processReleaseResources/out/resources-release.ap_" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-hdpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-hdpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-hdpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-ldpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-ldpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-ldpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-mdpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-mdpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-mdpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-xhdpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-xhdpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-xhdpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-xxhdpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-xxhdpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-xxhdpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-xxxhdpi_app_icon.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-xxxhdpi_app_icon_round.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/mipmap-xxxhdpi_ic_launcher_background.png.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/values-v21_values-v21.arsc.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/values-v28_values-v28.arsc.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/merged/release/values_values.arsc.flat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/res/symbol-table-with-package/release/package-aware-r.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/signing_config/release/out/signing-config.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/symbols/release/R.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/5.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/BuildConfig.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/R$id.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/R$mipmap.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/R$string.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/R$style.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/8/com/DefaultCompany/SurvivalHeroChaos/R.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/8/com/unity3d/player/R$style.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/8/com/unity3d/player/R.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexBuilder/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexMerger/release/0/classes.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/dexMerger/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/externalLibsDexMerger/release/0/classes.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/externalLibsDexMerger/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/mergeJavaRes/release/0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/mergeJavaRes/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/mergeJniLibs/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/intermediates/transforms/stripDebugSymbol/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/outputs/logs/manifest-merger-release-report.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/build/tmp/compileReleaseJavaWithJavac/source-classes-mapping.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-hdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-hdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-hdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-ldpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-ldpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-ldpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-mdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-mdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-mdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-xhdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-xhdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-xhdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-xxhdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-xxhdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-xxhdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-xxxhdpi/app_icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-xxxhdpi/app_icon_round.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/mipmap-xxxhdpi/ic_launcher_background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/values-v21/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/values-v28/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/values/ids.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/launcher/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/local.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/generated/source/buildConfig/release/com/unity3d/player/BuildConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/aapt_friendly_merged_manifests/release/aapt/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/aapt_friendly_merged_manifests/release/aapt/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/annotation_processor_list/release/annotationProcessors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/compile_library_classes/release/classes.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/compile_only_not_namespaced_r_class_jar/release/generateReleaseRFile/R.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/incremental/mergeReleaseJniLibFolders/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/incremental/mergeReleaseShaders/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/incremental/packageReleaseAssets/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/incremental/packageReleaseResources/compile-file-map.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/incremental/packageReleaseResources/merged.dir/values-v21/values-v21.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/incremental/packageReleaseResources/merged.dir/values-v28/values-v28.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/incremental/packageReleaseResources/merged.dir/values/values.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/incremental/packageReleaseResources/merger.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/incremental/release-mergeJniLibs/merge-state" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/intermediate-jars/release/jni/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/intermediate-jars/release/jni/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/intermediate-jars/release/jni/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/intermediate-jars/release/jni/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/intermediate-jars/release/jni/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/intermediate-jars/release/jni/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/unity3d/player/BuildConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes/com/unity3d/player/UnityPlayerActivity.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/Metadata/global-metadata.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/Resources/mscorlib.dll-resources.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/2.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/2.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/2.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/2.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/4.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/4.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/4.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/4.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/4.5/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/4.5/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/4.5/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/4.5/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/browscap.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/Managed/etc/mono/mconfig/config.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/boot.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/data.unity3d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/sharedassets1.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/sharedassets2.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_assets/release/out/bin/Data/unity default resources" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_java_res/release/res.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/library_manifest/release/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/merged_jni_libs/release/out/arm64-v8a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/merged_jni_libs/release/out/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/merged_jni_libs/release/out/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/merged_jni_libs/release/out/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/merged_jni_libs/release/out/armeabi-v7a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/merged_jni_libs/release/out/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/merged_jni_libs/release/out/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/merged_jni_libs/release/out/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/merged_manifests/release/output.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/packaged_res/release/values-v21/values-v21.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/packaged_res/release/values-v28/values-v28.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/packaged_res/release/values/values.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/res/symbol-table-with-package/release/package-aware-r.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/runtime_library_classes/release/classes.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/symbols/release/R.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/mergeJniLibs/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/0/lib/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/intermediates/transforms/stripDebugSymbol/release/__content__.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/outputs/logs/manifest-merger-release-report.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/build/tmp/compileReleaseJavaWithJavac/source-classes-mapping.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/libs/unity-classes.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/proguard-unity.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/Metadata/global-metadata.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/Resources/mscorlib.dll-resources.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/2.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.0/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/Browsers/Compat.browser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/machine.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/settings.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/4.5/web.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/browscap.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/Managed/etc/mono/mconfig/config.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/boot.config" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/data.unity3d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/sharedassets1.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/sharedassets2.resource" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/assets/bin/Data/unity default resources" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/java/com/unity3d/player/UnityPlayerActivity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/jniLibs/arm64-v8a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/jniLibs/arm64-v8a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/jniLibs/arm64-v8a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/jniLibs/arm64-v8a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/jniLibs/armeabi-v7a/gamesdk_classes_dex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/jniLibs/armeabi-v7a/libil2cpp.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/jniLibs/armeabi-v7a/libmain.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/jniLibs/armeabi-v7a/libunity.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/res/values-v21/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/res/values-v28/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/ProAnd2/unityLibrary/src/main/res/values/styles.xml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[C:\Users\neron\.android\avd\Pixel_3a_API_34_extension_level_7_x86_64.avd]" />
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Test" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectId" id="2R92ut5yKYriKREkxuwQEEbus9O" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;BundleExportedModule&quot;: &quot;Test.launcher&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;android.gradle.sync.needed&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/Remote unity/Dota/Dotasurvial/Test&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.17&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="launcher" type="AndroidRunConfigurationType" factoryName="Android App">
+      <module name="Test.launcher.main" />
+      <option name="DEPLOY" value="true" />
+      <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
+      <option name="DEPLOY_AS_INSTANT" value="false" />
+      <option name="ARTIFACT_NAME" value="" />
+      <option name="PM_INSTALL_OPTIONS" value="" />
+      <option name="ALL_USERS" value="false" />
+      <option name="ALWAYS_INSTALL_WITH_PM" value="false" />
+      <option name="CLEAR_APP_STORAGE" value="false" />
+      <option name="ACTIVITY_EXTRA_FLAGS" value="" />
+      <option name="MODE" value="default_activity" />
+      <option name="CLEAR_LOGCAT" value="false" />
+      <option name="SHOW_LOGCAT_AUTOMATICALLY" value="false" />
+      <option name="INSPECTION_WITHOUT_ACTIVITY_RESTART" value="false" />
+      <option name="TARGET_SELECTION_MODE" value="DEVICE_AND_SNAPSHOT_COMBO_BOX" />
+      <option name="SELECTED_CLOUD_MATRIX_CONFIGURATION_ID" value="-1" />
+      <option name="SELECTED_CLOUD_MATRIX_PROJECT_ID" value="" />
+      <option name="DEBUGGER_TYPE" value="Auto" />
+      <Auto>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Auto>
+      <Hybrid>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Hybrid>
+      <Java>
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Java>
+      <Native>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Native>
+      <Profilers>
+        <option name="ADVANCED_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_CONFIGURATION_NAME" value="Java/Kotlin Method Sample (legacy)" />
+        <option name="STARTUP_NATIVE_MEMORY_PROFILING_ENABLED" value="false" />
+        <option name="NATIVE_MEMORY_SAMPLE_RATE_BYTES" value="2048" />
+      </Profilers>
+      <option name="DEEP_LINK" value="" />
+      <option name="ACTIVITY_CLASS" value="" />
+      <option name="SEARCH_ACTIVITY_IN_GLOBAL_SCOPE" value="false" />
+      <option name="SKIP_ACTIVITY_VALIDATION" value="false" />
+      <method v="2">
+        <option name="Android.Gradle.BeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5b6a0c65-b549-42e7-9b70-5f282b140140" name="Changes" comment="" />
+      <created>1686648201158</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1686648201158</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

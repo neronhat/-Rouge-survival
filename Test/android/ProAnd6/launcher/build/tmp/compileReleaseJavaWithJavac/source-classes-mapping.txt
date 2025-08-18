@@ -1,0 +1,11 @@
+com/unity3d/player/R.java
+ com.unity3d.player.R
+ com.unity3d.player.R$style
+com/DefaultCompany/SurvivalHeroChaos/R.java
+ com.DefaultCompany.SurvivalHeroChaos.R
+ com.DefaultCompany.SurvivalHeroChaos.R$id
+ com.DefaultCompany.SurvivalHeroChaos.R$mipmap
+ com.DefaultCompany.SurvivalHeroChaos.R$string
+ com.DefaultCompany.SurvivalHeroChaos.R$style
+com/DefaultCompany/SurvivalHeroChaos/BuildConfig.java
+ com.DefaultCompany.SurvivalHeroChaos.BuildConfig
