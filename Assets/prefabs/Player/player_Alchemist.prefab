@@ -457,7 +457,7 @@ MonoBehaviour:
   max_time_per_regen_mana: 1
   percent_healing_hp: 0.2
   percent_regeneration_mana: 0.2
-  avatar: {fileID: 21300000, guid: 4d56dc2cfcc285949a1f34a90fed2601, type: 3}
+  avatar: {fileID: 5721304004252685819, guid: b9793ed75a2d9ae489c3e268c76b4ae7, type: 3}
   image_passive: {fileID: 0}
   image_ult: {fileID: 0}
 --- !u!114 &2373335571806771981
