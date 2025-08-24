@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: 78dd4fed677f14c409a89fb90ade52d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2194196575422157104
+    second: elf_hair_6_0
+  - first:
+      213: 7317259215162985269
+    second: elf_hair_6_1
+  - first:
+      213: 8426224187947830554
+    second: elf_hair_6_2
+  - first:
+      213: 724432478799211529
+    second: elf_hair_6_3
+  - first:
+      213: -9190877480400551855
+    second: elf_hair_6_4
+  - first:
+      213: 3280351271540531033
+    second: elf_hair_6_5
+  - first:
+      213: -1037736418085959058
+    second: elf_hair_6_6
+  - first:
+      213: 6808894226032357865
+    second: elf_hair_6_7
+  - first:
+      213: 5318673380892998788
+    second: elf_hair_6_8
+  - first:
+      213: -2770544217355407638
+    second: elf_hair_6_9
+  - first:
+      213: -4398429958966527145
+    second: elf_hair_6_10
+  - first:
+      213: 6881758697229459794
+    second: elf_hair_6_11
+  - first:
+      213: 5601908121882496567
+    second: elf_hair_6_12
+  - first:
+      213: -968260593681836343
+    second: elf_hair_6_13
+  - first:
+      213: -316536961868401252
+    second: elf_hair_6_14
+  - first:
+      213: 128902712529458599
+    second: elf_hair_6_15
+  - first:
+      213: -1233486661723344936
+    second: elf_hair_6_16
+  - first:
+      213: 3375098886625176584
+    second: elf_hair_6_17
+  - first:
+      213: 6181721581880417061
+    second: elf_hair_6_18
+  - first:
+      213: 316385260717809225
+    second: elf_hair_6_19
+  - first:
+      213: -2245811338835037585
+    second: elf_hair_6_20
+  - first:
+      213: -1887423522492307537
+    second: elf_hair_6_21
+  - first:
+      213: -310752540377998079
+    second: elf_hair_6_22
+  - first:
+      213: -510215159452751901
+    second: elf_hair_6_23
+  - first:
+      213: 8708733158822070119
+    second: elf_hair_6_24
+  - first:
+      213: -630194508549917477
+    second: elf_hair_6_25
+  - first:
+      213: -740321578150938229
+    second: elf_hair_6_26
+  - first:
+      213: -2928354405517029499
+    second: elf_hair_6_27
+  - first:
+      213: 1589586033090648634
+    second: elf_hair_6_28
+  - first:
+      213: -5331703183310842536
+    second: elf_hair_6_29
+  - first:
+      213: 1606456572753673883
+    second: elf_hair_6_30
+  - first:
+      213: -8643220029412687508
+    second: elf_hair_6_31
+  - first:
+      213: -6383787677074136023
+    second: elf_hair_6_32
+  - first:
+      213: 8203879108553466189
+    second: elf_hair_6_33
+  - first:
+      213: -8739741964675574898
+    second: elf_hair_6_34
+  - first:
+      213: -7018584320169054912
+    second: elf_hair_6_35
+  - first:
+      213: 2630861067051153989
+    second: elf_hair_6_36
+  - first:
+      213: -4396568362498023491
+    second: elf_hair_6_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: elf_hair_6_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 70
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0319a65f82a537e10800000000000000
+      internalID: 2194196575422157104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 71
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b4e39dc702c8560800000000000000
+      internalID: 7317259215162985269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 79
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d4f604146ffe470800000000000000
+      internalID: 8426224187947830554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 68
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c25925083bd0a00800000000000000
+      internalID: 724432478799211529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 78
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150869e70a1737080800000000000000
+      internalID: -9190877480400551855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 80
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f9ca6f916268d20800000000000000
+      internalID: 3280351271540531033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_6
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 81
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a0085d9383991f0800000000000000
+      internalID: -1037736418085959058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_7
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 83
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1fdd7393d0e7e50800000000000000
+      internalID: 6808894226032357865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_8
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 81
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48cf378a249bfc940800000000000000
+      internalID: 5318673380892998788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_9
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 80
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeea40a96bc0d89d0800000000000000
+      internalID: -2770544217355407638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_10
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 83
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b3d569143a5f2c0800000000000000
+      internalID: -4398429958966527145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_11
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 75
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2512152f21be08f50800000000000000
+      internalID: 6881758697229459794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_12
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 69
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e8e25b1c9fdbd40800000000000000
+      internalID: 5601908121882496567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_13
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 70
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6d59fbe1c0092f0800000000000000
+      internalID: -968260593681836343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_14
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c957d8d6f4f6b9bf0800000000000000
+      internalID: -316536961868401252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_15
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 38
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a517e68554f9c100800000000000000
+      internalID: 128902712529458599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_16
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 45
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df2ccc9a66c1eee0800000000000000
+      internalID: -1233486661723344936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_17
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 38
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c2c1b2e82c6de20800000000000000
+      internalID: 3375098886625176584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_18
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 48
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b195cc603e9c550800000000000000
+      internalID: 6181721581880417061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_19
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 50
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e1145e7b6046400800000000000000
+      internalID: 316385260717809225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_20
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 48
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6271347c7645d0e0800000000000000
+      internalID: -2245811338835037585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_21
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 48
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa721296e468ec5e0800000000000000
+      internalID: -1887423522492307537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_22
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 44
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d18b1063cffabf0800000000000000
+      internalID: -310752540377998079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_23
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 48
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7acc5040a5be8f0800000000000000
+      internalID: -510215159452751901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_24
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 51
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7674147caa2abd870800000000000000
+      internalID: 8708733158822070119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_25
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 38
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4fa72fe691147f0800000000000000
+      internalID: -630194508549917477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_26
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 38
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89b1c27279d9b5f0800000000000000
+      internalID: -740321578150938229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_27
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 16
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f05baee256c57d0800000000000000
+      internalID: -2928354405517029499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_28
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 17
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a5a4a33185f0610800000000000000
+      internalID: 1589586033090648634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_29
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 16
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85510fe043cf106b0800000000000000
+      internalID: -5331703183310842536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_30
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 12
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ef216ddb74b4610800000000000000
+      internalID: 1606456572753673883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_31
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 18
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61c05f4d2d1d0880800000000000000
+      internalID: -8643220029412687508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_32
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 15
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924ea723eea3867a0800000000000000
+      internalID: -6383787677074136023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_33
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 13
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41e39d45980ad170800000000000000
+      internalID: 8203879108553466189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_34
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 16
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8310fefcf236b680800000000000000
+      internalID: -8739741964675574898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_35
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 14
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d62323fbaf89e90800000000000000
+      internalID: -7018584320169054912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_36
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 13
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a3dfa9332b28420800000000000000
+      internalID: 2630861067051153989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: elf_hair_6_37
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf959a4e504cf2c0800000000000000
+      internalID: -4396568362498023491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      elf_hair_6_0: 2194196575422157104
+      elf_hair_6_1: 7317259215162985269
+      elf_hair_6_10: -4398429958966527145
+      elf_hair_6_11: 6881758697229459794
+      elf_hair_6_12: 5601908121882496567
+      elf_hair_6_13: -968260593681836343
+      elf_hair_6_14: -316536961868401252
+      elf_hair_6_15: 128902712529458599
+      elf_hair_6_16: -1233486661723344936
+      elf_hair_6_17: 3375098886625176584
+      elf_hair_6_18: 6181721581880417061
+      elf_hair_6_19: 316385260717809225
+      elf_hair_6_2: 8426224187947830554
+      elf_hair_6_20: -2245811338835037585
+      elf_hair_6_21: -1887423522492307537
+      elf_hair_6_22: -310752540377998079
+      elf_hair_6_23: -510215159452751901
+      elf_hair_6_24: 8708733158822070119
+      elf_hair_6_25: -630194508549917477
+      elf_hair_6_26: -740321578150938229
+      elf_hair_6_27: -2928354405517029499
+      elf_hair_6_28: 1589586033090648634
+      elf_hair_6_29: -5331703183310842536
+      elf_hair_6_3: 724432478799211529
+      elf_hair_6_30: 1606456572753673883
+      elf_hair_6_31: -8643220029412687508
+      elf_hair_6_32: -6383787677074136023
+      elf_hair_6_33: 8203879108553466189
+      elf_hair_6_34: -8739741964675574898
+      elf_hair_6_35: -7018584320169054912
+      elf_hair_6_36: 2630861067051153989
+      elf_hair_6_37: -4396568362498023491
+      elf_hair_6_4: -9190877480400551855
+      elf_hair_6_5: 3280351271540531033
+      elf_hair_6_6: -1037736418085959058
+      elf_hair_6_7: 6808894226032357865
+      elf_hair_6_8: 5318673380892998788
+      elf_hair_6_9: -2770544217355407638
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

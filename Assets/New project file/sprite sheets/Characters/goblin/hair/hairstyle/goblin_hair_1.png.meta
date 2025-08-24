@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: 3e98b372a2875f048964e813e44a20ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1225138713221387898
+    second: goblin_hair_1_0
+  - first:
+      213: -7688336343993158008
+    second: goblin_hair_1_1
+  - first:
+      213: -8799354409121132022
+    second: goblin_hair_1_2
+  - first:
+      213: 4737316600804573819
+    second: goblin_hair_1_3
+  - first:
+      213: -8370706285214709595
+    second: goblin_hair_1_4
+  - first:
+      213: -2588175074817314526
+    second: goblin_hair_1_5
+  - first:
+      213: -3914868835186301515
+    second: goblin_hair_1_6
+  - first:
+      213: 8075034032019070689
+    second: goblin_hair_1_7
+  - first:
+      213: -1463073032073560507
+    second: goblin_hair_1_8
+  - first:
+      213: -8904811008777215874
+    second: goblin_hair_1_9
+  - first:
+      213: 3874582233786522743
+    second: goblin_hair_1_10
+  - first:
+      213: 3841797916903289692
+    second: goblin_hair_1_11
+  - first:
+      213: 8638912451265026765
+    second: goblin_hair_1_12
+  - first:
+      213: 3471009164113079652
+    second: goblin_hair_1_13
+  - first:
+      213: -7156741634529525278
+    second: goblin_hair_1_14
+  - first:
+      213: -5625021539571646591
+    second: goblin_hair_1_15
+  - first:
+      213: -4423932791979574665
+    second: goblin_hair_1_16
+  - first:
+      213: -6167319859035151080
+    second: goblin_hair_1_17
+  - first:
+      213: -1736297183009097482
+    second: goblin_hair_1_18
+  - first:
+      213: 3396072732657422135
+    second: goblin_hair_1_19
+  - first:
+      213: -8874063719493200237
+    second: goblin_hair_1_20
+  - first:
+      213: 4162845108306365634
+    second: goblin_hair_1_21
+  - first:
+      213: 9133819680461919245
+    second: goblin_hair_1_22
+  - first:
+      213: 2390464732320269093
+    second: goblin_hair_1_23
+  - first:
+      213: 3507993365761934565
+    second: goblin_hair_1_24
+  - first:
+      213: 6237519850574866365
+    second: goblin_hair_1_25
+  - first:
+      213: -7132035583265174100
+    second: goblin_hair_1_26
+  - first:
+      213: 7187753790360827611
+    second: goblin_hair_1_27
+  - first:
+      213: 941563722916446835
+    second: goblin_hair_1_28
+  - first:
+      213: -2739549781648177317
+    second: goblin_hair_1_29
+  - first:
+      213: 6646164780967122451
+    second: goblin_hair_1_30
+  - first:
+      213: -8332499047742555955
+    second: goblin_hair_1_31
+  - first:
+      213: 4785650838777383033
+    second: goblin_hair_1_32
+  - first:
+      213: 4594804490066782769
+    second: goblin_hair_1_33
+  - first:
+      213: 2264686040130329597
+    second: goblin_hair_1_34
+  - first:
+      213: 1455191929074389289
+    second: goblin_hair_1_35
+  - first:
+      213: -4899440641312652350
+    second: goblin_hair_1_36
+  - first:
+      213: 6481392645346437385
+    second: goblin_hair_1_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: goblin_hair_1_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 70
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6892cd5d4de6ffee0800000000000000
+      internalID: -1225138713221387898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 71
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886ff8664da8d4590800000000000000
+      internalID: -7688336343993158008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 79
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02519f29c962e580800000000000000
+      internalID: -8799354409121132022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 68
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72848b59545eb140800000000000000
+      internalID: 4737316600804573819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 78
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8c5a6cbf645db80800000000000000
+      internalID: -8370706285214709595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 80
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2217ef07b74f41cd0800000000000000
+      internalID: -2588175074817314526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_6
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 81
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5297849879ba9c0800000000000000
+      internalID: -3914868835186301515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_7
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 83
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eedfa33ba8401070800000000000000
+      internalID: 8075034032019070689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_8
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 81
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e3dca34de12bbe0800000000000000
+      internalID: -1463073032073560507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_9
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 80
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70a8d53191cb6480800000000000000
+      internalID: -8904811008777215874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_10
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 83
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c92e1630845c530800000000000000
+      internalID: 3874582233786522743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_11
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 75
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c533bd7c9dec05530800000000000000
+      internalID: 3841797916903289692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_12
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 69
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcad95f7a1593e770800000000000000
+      internalID: 8638912451265026765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_13
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 70
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46de51fc1708b2030800000000000000
+      internalID: 3471009164113079652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_14
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e18e94c6652eac90800000000000000
+      internalID: -7156741634529525278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_15
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 38
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f39ef56b8efe1b0800000000000000
+      internalID: -5625021539571646591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_16
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 45
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77afadf80980b92c0800000000000000
+      internalID: -4423932791979574665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_17
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 38
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8156ff99347496aa0800000000000000
+      internalID: -6167319859035151080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_18
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 48
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f83b3e49ee67e7e0800000000000000
+      internalID: -1736297183009097482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_19
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 50
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f8f6d3826412f20800000000000000
+      internalID: 3396072732657422135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_20
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 48
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3961d6d501ef8d480800000000000000
+      internalID: -8874063719493200237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_21
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 48
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccc29ff19565c930800000000000000
+      internalID: 4162845108306365634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_22
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 44
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0497683b98d1ce70800000000000000
+      internalID: 9133819680461919245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_23
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 48
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5238c024203ac2120800000000000000
+      internalID: 2390464732320269093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_24
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 51
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4caa84165eea030800000000000000
+      internalID: 3507993365761934565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_25
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 38
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db766fc914f109650800000000000000
+      internalID: 6237519850574866365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_26
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 38
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad88069c6be50d90800000000000000
+      internalID: -7132035583265174100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_27
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 16
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6bc6f6df700c360800000000000000
+      internalID: 7187753790360827611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_28
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 17
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37244d5a73b111d00800000000000000
+      internalID: 941563722916446835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_29
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 16
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b578c540df92bf9d0800000000000000
+      internalID: -2739549781648177317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_30
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 12
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316d148c7abeb3c50800000000000000
+      internalID: 6646164780967122451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_31
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 18
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8360873440d5c80800000000000000
+      internalID: -8332499047742555955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_32
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 15
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9784068151c0a6240800000000000000
+      internalID: 4785650838777383033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_33
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 13
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13aecc2e65604cf30800000000000000
+      internalID: 4594804490066782769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_34
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 16
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb11c564f7cd6f10800000000000000
+      internalID: 2264686040130329597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_35
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 14
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9219e7c7951e13410800000000000000
+      internalID: 1455191929074389289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_36
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 13
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c38270f1b0b10cb0800000000000000
+      internalID: -4899440641312652350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_hair_1_37
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90924b3654882f950800000000000000
+      internalID: 6481392645346437385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      goblin_hair_1_0: -1225138713221387898
+      goblin_hair_1_1: -7688336343993158008
+      goblin_hair_1_10: 3874582233786522743
+      goblin_hair_1_11: 3841797916903289692
+      goblin_hair_1_12: 8638912451265026765
+      goblin_hair_1_13: 3471009164113079652
+      goblin_hair_1_14: -7156741634529525278
+      goblin_hair_1_15: -5625021539571646591
+      goblin_hair_1_16: -4423932791979574665
+      goblin_hair_1_17: -6167319859035151080
+      goblin_hair_1_18: -1736297183009097482
+      goblin_hair_1_19: 3396072732657422135
+      goblin_hair_1_2: -8799354409121132022
+      goblin_hair_1_20: -8874063719493200237
+      goblin_hair_1_21: 4162845108306365634
+      goblin_hair_1_22: 9133819680461919245
+      goblin_hair_1_23: 2390464732320269093
+      goblin_hair_1_24: 3507993365761934565
+      goblin_hair_1_25: 6237519850574866365
+      goblin_hair_1_26: -7132035583265174100
+      goblin_hair_1_27: 7187753790360827611
+      goblin_hair_1_28: 941563722916446835
+      goblin_hair_1_29: -2739549781648177317
+      goblin_hair_1_3: 4737316600804573819
+      goblin_hair_1_30: 6646164780967122451
+      goblin_hair_1_31: -8332499047742555955
+      goblin_hair_1_32: 4785650838777383033
+      goblin_hair_1_33: 4594804490066782769
+      goblin_hair_1_34: 2264686040130329597
+      goblin_hair_1_35: 1455191929074389289
+      goblin_hair_1_36: -4899440641312652350
+      goblin_hair_1_37: 6481392645346437385
+      goblin_hair_1_4: -8370706285214709595
+      goblin_hair_1_5: -2588175074817314526
+      goblin_hair_1_6: -3914868835186301515
+      goblin_hair_1_7: 8075034032019070689
+      goblin_hair_1_8: -1463073032073560507
+      goblin_hair_1_9: -8904811008777215874
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

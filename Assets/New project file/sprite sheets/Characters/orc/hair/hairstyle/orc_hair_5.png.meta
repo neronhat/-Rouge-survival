@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: 674ac18fe2651d045b13d23781a21433
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4789779565835400733
+    second: orc_hair_5_0
+  - first:
+      213: 3237438519130673737
+    second: orc_hair_5_1
+  - first:
+      213: -7132996248133430197
+    second: orc_hair_5_2
+  - first:
+      213: -8778387180858272473
+    second: orc_hair_5_3
+  - first:
+      213: -5638207001681689023
+    second: orc_hair_5_4
+  - first:
+      213: -2827069958280828875
+    second: orc_hair_5_5
+  - first:
+      213: 7977562642601621264
+    second: orc_hair_5_6
+  - first:
+      213: -5748881247369480196
+    second: orc_hair_5_7
+  - first:
+      213: 2000151620999526495
+    second: orc_hair_5_8
+  - first:
+      213: -2202765651068146190
+    second: orc_hair_5_9
+  - first:
+      213: 6517303135508627491
+    second: orc_hair_5_10
+  - first:
+      213: 2941202615246935193
+    second: orc_hair_5_11
+  - first:
+      213: 211986508622790434
+    second: orc_hair_5_12
+  - first:
+      213: -959029649370922304
+    second: orc_hair_5_13
+  - first:
+      213: 7802351220739345641
+    second: orc_hair_5_14
+  - first:
+      213: -4487157487918749235
+    second: orc_hair_5_15
+  - first:
+      213: -6304146567599237536
+    second: orc_hair_5_16
+  - first:
+      213: -3997193408041126446
+    second: orc_hair_5_17
+  - first:
+      213: 8233872703191154336
+    second: orc_hair_5_18
+  - first:
+      213: 7411910477316672936
+    second: orc_hair_5_19
+  - first:
+      213: -9014247676431302623
+    second: orc_hair_5_20
+  - first:
+      213: 3121862745554769221
+    second: orc_hair_5_21
+  - first:
+      213: -6305819348109976373
+    second: orc_hair_5_22
+  - first:
+      213: -6219350877734689604
+    second: orc_hair_5_23
+  - first:
+      213: -867715544722614594
+    second: orc_hair_5_24
+  - first:
+      213: -1757015929614200086
+    second: orc_hair_5_25
+  - first:
+      213: 3616491239317376144
+    second: orc_hair_5_26
+  - first:
+      213: -1018743343188630348
+    second: orc_hair_5_27
+  - first:
+      213: -5871264583279899869
+    second: orc_hair_5_28
+  - first:
+      213: -333569548890467614
+    second: orc_hair_5_29
+  - first:
+      213: 7744425253258228801
+    second: orc_hair_5_30
+  - first:
+      213: 1511563007188298356
+    second: orc_hair_5_31
+  - first:
+      213: 5961622219014637794
+    second: orc_hair_5_32
+  - first:
+      213: 5549083711905120347
+    second: orc_hair_5_33
+  - first:
+      213: -1453592233805388207
+    second: orc_hair_5_34
+  - first:
+      213: 4697917217812894821
+    second: orc_hair_5_35
+  - first:
+      213: -5400789821770476592
+    second: orc_hair_5_36
+  - first:
+      213: 864229175524464324
+    second: orc_hair_5_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: orc_hair_5_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 70
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9c4f9bcd8478db0800000000000000
+      internalID: -4789779565835400733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 70
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94253f23e21bdec20800000000000000
+      internalID: 3237438519130673737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 79
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4410dd54b1820d90800000000000000
+      internalID: -7132996248133430197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 68
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72599107e57ec2680800000000000000
+      internalID: -8778387180858272473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 78
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14684aeba9011c1b0800000000000000
+      internalID: -5638207001681689023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 79
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5382e75f9da34c8d0800000000000000
+      internalID: -2827069958280828875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_6
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 80
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01732bdd4fef5be60800000000000000
+      internalID: 7977562642601621264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_7
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 83
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf733a2e6fed730b0800000000000000
+      internalID: -5748881247369480196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_8
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 80
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5839925d47f1cb10800000000000000
+      internalID: 2000151620999526495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_9
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 80
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fda6a4af443e61e0800000000000000
+      internalID: -2202765651068146190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_10
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 83
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320088debac127a50800000000000000
+      internalID: 6517303135508627491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_11
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 75
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9945e36023041d820800000000000000
+      internalID: 2941202615246935193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_12
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 69
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ff2af3b9021f200800000000000000
+      internalID: 211986508622790434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_13
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 70
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2cd247d97d0b2f0800000000000000
+      internalID: -959029649370922304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_14
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec010db815874c60800000000000000
+      internalID: 7802351220739345641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_15
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 38
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc96e59e90a6ab1c0800000000000000
+      internalID: -4487157487918749235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_16
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 45
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066df3af81c2388a0800000000000000
+      internalID: -6304146567599237536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_17
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 38
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5fc2ff5cd1788c0800000000000000
+      internalID: -3997193408041126446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_18
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 48
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae7e7f3997944270800000000000000
+      internalID: 8233872703191154336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_19
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 51
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8adc4732f456cd660800000000000000
+      internalID: 7411910477316672936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_20
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 48
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1200ce07f75f6e280800000000000000
+      internalID: -9014247676431302623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_21
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 48
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545515270a5135b20800000000000000
+      internalID: 3121862745554769221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_22
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 44
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc9e1a66ba3d78a0800000000000000
+      internalID: -6305819348109976373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_23
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 47
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb42c17045d60b9a0800000000000000
+      internalID: -6219350877734689604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_24
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 51
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb659b63f4145f3f0800000000000000
+      internalID: -867715544722614594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_25
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 38
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae294a23253dd97e0800000000000000
+      internalID: -1757015929614200086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_26
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 38
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c03d40f9b503230800000000000000
+      internalID: 3616491239317376144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_27
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 16
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4a2ffa352bcd1f0800000000000000
+      internalID: -1018743343188630348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_28
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 16
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b054308f3158ea0800000000000000
+      internalID: -5871264583279899869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_29
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 17
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e21f7a334cee5bf0800000000000000
+      internalID: -333569548890467614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_30
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 12
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14475027cb9b97b60800000000000000
+      internalID: 7744425253258228801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_31
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 17
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a6413eb862af410800000000000000
+      internalID: 1511563007188298356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_32
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 16
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8817972dfebb250800000000000000
+      internalID: 5961622219014637794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_33
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 13
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50c2055c3e420d40800000000000000
+      internalID: 5549083711905120347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_34
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 16
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15663c7909dc3dbe0800000000000000
+      internalID: -1453592233805388207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_35
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 14
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564dde7a1da523140800000000000000
+      internalID: 4697917217812894821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_36
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 13
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d353de854a8c05b0800000000000000
+      internalID: -5400789821770476592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_hair_5_37
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c61aa33bdb5efb00800000000000000
+      internalID: 864229175524464324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      orc_hair_5_0: -4789779565835400733
+      orc_hair_5_1: 3237438519130673737
+      orc_hair_5_10: 6517303135508627491
+      orc_hair_5_11: 2941202615246935193
+      orc_hair_5_12: 211986508622790434
+      orc_hair_5_13: -959029649370922304
+      orc_hair_5_14: 7802351220739345641
+      orc_hair_5_15: -4487157487918749235
+      orc_hair_5_16: -6304146567599237536
+      orc_hair_5_17: -3997193408041126446
+      orc_hair_5_18: 8233872703191154336
+      orc_hair_5_19: 7411910477316672936
+      orc_hair_5_2: -7132996248133430197
+      orc_hair_5_20: -9014247676431302623
+      orc_hair_5_21: 3121862745554769221
+      orc_hair_5_22: -6305819348109976373
+      orc_hair_5_23: -6219350877734689604
+      orc_hair_5_24: -867715544722614594
+      orc_hair_5_25: -1757015929614200086
+      orc_hair_5_26: 3616491239317376144
+      orc_hair_5_27: -1018743343188630348
+      orc_hair_5_28: -5871264583279899869
+      orc_hair_5_29: -333569548890467614
+      orc_hair_5_3: -8778387180858272473
+      orc_hair_5_30: 7744425253258228801
+      orc_hair_5_31: 1511563007188298356
+      orc_hair_5_32: 5961622219014637794
+      orc_hair_5_33: 5549083711905120347
+      orc_hair_5_34: -1453592233805388207
+      orc_hair_5_35: 4697917217812894821
+      orc_hair_5_36: -5400789821770476592
+      orc_hair_5_37: 864229175524464324
+      orc_hair_5_4: -5638207001681689023
+      orc_hair_5_5: -2827069958280828875
+      orc_hair_5_6: 7977562642601621264
+      orc_hair_5_7: -5748881247369480196
+      orc_hair_5_8: 2000151620999526495
+      orc_hair_5_9: -2202765651068146190
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

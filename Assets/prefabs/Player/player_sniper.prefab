@@ -405,7 +405,7 @@ MonoBehaviour:
   max_time_per_regen_mana: 1
   percent_healing_hp: 0.2
   percent_regeneration_mana: 0.2
-  avatar: {fileID: 21300000, guid: ace517aa00ce3bf448338d26faab1214, type: 3}
+  avatar: {fileID: 176152481742813243, guid: 838d06bc9965fbc49be29a3253a1ff3c, type: 3}
   image_passive: {fileID: 0}
   image_ult: {fileID: 0}
 --- !u!114 &5125782892473023184
@@ -815,7 +815,7 @@ MonoBehaviour:
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
   m_DynamicPixelsPerUnit: 100
-  m_PresetInfoIsWorld: 0
+  m_PresetInfoIsWorld: 1
 --- !u!114 &5125782892804883885
 MonoBehaviour:
   m_ObjectHideFlags: 0
